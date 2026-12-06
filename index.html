@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2027년 부산광역시 예산안 — 인터랙티브 비주얼 리포트</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Top Sticky Navigation -->
+  <header class="top-nav">
+    <div class="nav-inner">
+      <a href="#top" class="brand-logo">
+        <span class="logo-dot"></span>
+        <span>BUSAN <strong>2027</strong> BUDGET</span>
+      </a>
+      <nav class="nav-links" aria-label="주요 섹션">
+        <a href="#video-briefing">브리핑 영상</a>
+        <a href="#overview">총괄·세입</a>
+        <a href="#pillars">4대 중점분야</a>
+        <a href="#tasks-map">16대 과제</a>
+        <a href="#roadmap">변화·복지</a>
+      </nav>
+      <a href="./11-9(월)%20보도자료_요약.pdf" download="11-9(월) 보도자료_요약.pdf" class="btn-pill btn-emerald btn-sm">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M12 3V15M12 15L7 10M12 15L17 10" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M4 17V19C4 20.1046 4.89543 21 6 21H18C19.1046 21 20 20.1046 20 19V17" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+        </svg>
+        요약 PDF 다운로드
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 1. Diagonal Color-Split Cover (Archetype 1) -->
+    <section class="hero-cover">
+      <div class="hero-bg-green" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="hero-visual">
+          <!-- Flat Vector Illustration: Clouds + Giant Laptop + Growth Chart + Accent Arrow -->
+          <svg class="hero-svg" viewBox="0 0 520 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="2027년 부산 예산안 성장 일러스트">
+            <!-- Soft Cloud Shapes -->
+            <rect x="28" y="42" width="130" height="38" rx="19" fill="#E8F0F2"/>
+            <circle cx="72" cy="42" r="22" fill="#E8F0F2"/>
+            <circle cx="106" cy="46" r="16" fill="#E8F0F2"/>
+            <rect x="310" y="28" width="110" height="32" rx="16" fill="#E8F0F2"/>
+            <circle cx="352" cy="28" r="18" fill="#E8F0F2"/>
+
+            <!-- Shadow under Laptop -->
+            <ellipse cx="245" cy="364" rx="175" ry="18" fill="#B4BABC" opacity="0.45"/>
+
+            <!-- Giant Laptop Base -->
+            <rect x="78" y="106" width="330" height="222" rx="18" fill="#4582F5"/>
+            <rect x="94" y="122" width="298" height="190" rx="10" fill="#FFFFFF"/>
+            <path d="M44 328H442C446 344 432 356 414 356H72C54 356 40 344 44 328Z" fill="#3269C3"/>
+            <rect x="206" y="334" width="74" height="8" rx="4" fill="#E8F0F2"/>
+
+            <!-- Dashboard UI Inside Giant Laptop -->
+            <rect x="114" y="142" width="120" height="16" rx="8" fill="#E8F0F2"/>
+            <rect x="114" y="168" width="84" height="10" rx="5" fill="#DAE4E8"/>
+            <!-- Mini Bars -->
+            <rect x="116" y="238" width="34" height="54" rx="8" fill="#E64437"/>
+            <rect x="162" y="212" width="34" height="80" rx="8" fill="#FFBB00"/>
+            <rect x="208" y="182" width="34" height="110" rx="8" fill="#36A755"/>
+            <rect x="254" y="156" width="34" height="136" rx="8" fill="#4582F5"/>
+
+            <!-- Donut Badge Inside Screen -->
+            <circle cx="336" cy="204" r="36" fill="#F5F6F8"/>
+            <circle cx="336" cy="204" r="24" stroke="#36A755" stroke-width="12" stroke-dasharray="115 151" stroke-linecap="round"/>
+            <text x="336" y="209" text-anchor="middle" fill="#1E293B" font-size="13" font-weight="800">+7.9%</text>
+
+            <!-- Foliage Left -->
+            <path d="M58 328C58 278 86 246 86 246C86 246 110 278 110 328H58Z" fill="#115B3A"/>
+            <path d="M36 328C36 292 58 268 58 268C58 268 78 292 78 328H36Z" fill="#36A755"/>
+
+            <!-- Dynamic Yellow Growth Arrow Crossing Boundary -->
+            <path d="M122 288L252 218L304 244L448 118" stroke="#FABD03" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M414 114L458 108L448 152Z" fill="#FABD03"/>
+
+            <!-- Small Scale-Play Person Figure -->
+            <circle cx="394" cy="284" r="13" fill="#F08D6E"/>
+            <path d="M376 328C376 306 384 298 394 298C404 298 412 306 412 328H376Z" fill="#1E293B"/>
+            <rect x="382" y="328" width="9" height="28" rx="4" fill="#3269C3"/>
+            <rect x="397" y="328" width="9" height="28" rx="4" fill="#3269C3"/>
+          </svg>
+        </div>
+
+        <div class="hero-copy">
+          <span class="eyebrow">BUSAN METROPOLITAN CITY · 2027 BUDGET BRIEFING</span>
+          <h1>미래 대전환의 중심,<br />해양수도 부산!</h1>
+          <p class="hero-desc">
+            총 <strong>19조 3,513억 원</strong> 규모(전년 대비 +7.9%)의 2027년 부산광역시 예산안.
+            안정적 재정운용 속 해양수도·AI·관광·생활체육 전략 투자를 한눈에 탐색하세요.
+          </p>
+          <div class="hero-actions">
+            <a href="./11-9(월)%20보도자료_요약.pdf" download="11-9(월) 보도자료_요약.pdf" class="btn-pill btn-amber">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 3V15M12 15L7 10M12 15L17 10" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M4 17V19C4 20.1046 4.89543 21 6 21H18C19.1046 21 20 20.1046 20 19V17" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+              </svg>
+              요약 리포트 PDF 다운로드
+            </a>
+            <a href="#video-briefing" class="btn-pill btn-white-outline">
+              ▶ 브리핑 영상 보기
+            </a>
+          </div>
+          <div class="hero-meta">
+            <span>부산광역시 보도자료 (2026. 11. 9. 배포)</span>
+            <span>·</span>
+            <span>예산담당관 예산총괄팀</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Headline KPI Strip (Growth Cards) -->
+    <section class="kpi-strip">
+      <div class="container">
+        <div class="kpi-grid">
+          <article class="kpi-card kpi-blue">
+            <span class="kpi-label">2027년 총 예산안</span>
+            <strong class="kpi-value">19조 3,513억 원</strong>
+            <span class="kpi-sub">▲ 1조 4,202억 원 (+7.9%)</span>
+          </article>
+          <article class="kpi-card kpi-slate">
+            <span class="kpi-label">일반 / 특별회계 비중</span>
+            <strong class="kpi-value">80.2% / 19.8%</strong>
+            <span class="kpi-sub">일반 15.53조 · 특별 3.82조</span>
+          </article>
+          <article class="kpi-card kpi-green">
+            <span class="kpi-label">최고 증가율 분야</span>
+            <strong class="kpi-value">해양수도 +30.7%</strong>
+            <span class="kpi-sub">혁신경제도시 +24.9% 뒤이어</span>
+          </article>
+          <article class="kpi-card kpi-coral">
+            <span class="kpi-label">최대 투자 규모 분야</span>
+            <strong class="kpi-value">9조 540억 원</strong>
+            <span class="kpi-sub">시민행복도시 (전년비 +11.9%)</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Video Briefing Section (DESIGN.mp4) -->
+    <section id="video-briefing" class="section-video">
+      <div class="container">
+        <div class="video-layout">
+          <div class="video-info">
+            <span class="section-tag tag-amber">VISUAL BRIEFING</span>
+            <h2>영상으로 보는<br />2027 부산 예산안</h2>
+            <p>
+              핵심 투자 방향과 4대 전략 분야의 주요 변화를 모션 그래픽 브리핑 영상으로 확인하고,
+              아래에서 세부 데이터와 사업을 직접 비교해 보세요.
+            </p>
+            <div class="video-highlights">
+              <div class="vh-item">
+                <span class="vh-dot dot-blue"></span>
+                <div>
+                  <strong>해양수도 +30.7% 도약</strong>
+                  <span>북극항로·해운기업 이전·K-해양 AI벨트</span>
+                </div>
+              </div>
+              <div class="vh-item">
+                <span class="vh-dot dot-green"></span>
+                <div>
+                  <strong>생활밀착 교통·복지 혁신</strong>
+                  <span>수정산터널 무료화·대중교통 통합패스·아이맞이지원금</span>
+                </div>
+              </div>
+            </div>
+            <div class="video-actions">
+              <a href="./11-9(월)%20보도자료_요약.pdf" download="11-9(월) 보도자료_요약.pdf" class="btn-pill btn-blue">
+                PDF 원문 내려받기
+              </a>
+            </div>
+          </div>
+
+          <div class="video-frame-card">
+            <div class="device-topbar">
+              <span class="tb-dot tb-red"></span>
+              <span class="tb-dot tb-amber"></span>
+              <span class="tb-dot tb-green"></span>
+              <span class="tb-title">DESIGN.mp4 — 2027 부산광역시 예산안 브리핑</span>
+            </div>
+            <div class="video-wrapper">
+              <video id="briefingVideo" controls playsinline preload="metadata">
+                <source src="./DESIGN.mp4" type="video/mp4" />
+                브라우저가 HTML5 비디오 재생을 지원하지 않습니다.
+              </video>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Symmetric Two-Tone Split: 총괄 규모 및 재원별 세입 구성 (Archetype 2 & 5) -->
+    <section id="overview" class="section-two-tone">
+      <div class="container">
+        <div class="section-head light-head">
+          <span class="section-tag tag-white">01 · BUDGET OVERVIEW</span>
+          <h2>총괄 규모 및 재원별 세입 현황</h2>
+          <p>일반회계 15조 5,276억 원(+7.8%)과 특별회계 3조 8,237억 원(+8.4%)의 균형 있는 확장 편성</p>
+        </div>
+
+        <div class="overview-grid">
+          <!-- Left Card: 회계별 예산 규모 비교 -->
+          <div class="surface-card">
+            <div class="card-head-row">
+              <div>
+                <h3>회계별 예산 규모 비교 ('26 vs '27)</h3>
+                <p class="card-sub">단위: 억 원 (막대에 마우스를 올려 상세 수치를 확인하세요)</p>
+              </div>
+              <div class="legend-inline">
+                <span><i class="lg-box lg-gray"></i>2026년 당초</span>
+                <span><i class="lg-box lg-blue"></i>2027년(안)</span>
+              </div>
+            </div>
+            <div id="accountChart" class="chart-box"></div>
+          </div>
+
+          <!-- Right Card: 재원별 세입 구성 & 증감률 -->
+          <div class="surface-card">
+            <div class="card-head-row">
+              <div>
+                <h3>2027년 재원별 세입 구성 (총 19.35조)</h3>
+                <p class="card-sub">국고보조금 40.3% · 지방세 27.8% · 지방교부세 12.5%</p>
+              </div>
+            </div>
+            <div class="revenue-split">
+              <div id="revenueDonut" class="donut-box"></div>
+              <div id="revenueBars" class="rev-bars-box"></div>
+            </div>
+            <p class="footnote">
+              ※ 일반회계 국고보조금 6조 3,908억 원(전년 대비 +10.5%) · 지방채 8,250억 원(지역개발기금 350억 원 별도)
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. 4대 투자 중점 분야 Interactive Explorer -->
+    <section id="pillars" class="section-pillars">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag tag-blue">02 · FOUR STRATEGIC PILLARS</span>
+          <h2>4대 투자 중점 분야별 세부 분석</h2>
+          <p>분야를 선택하면 과제별 예산 비교, 역점사업 TOP 10, 핵심 사업 내역이 즉시 전환됩니다.</p>
+        </div>
+
+        <!-- Pillar Tabs -->
+        <div class="pillar-tabs" role="tablist" aria-label="4대 투자 중점 분야">
+          <button class="pillar-tab active" data-pillar="0" role="tab" aria-selected="true">
+            <span class="pt-num">01</span>
+            <span class="pt-title">해양수도</span>
+            <span class="pt-meta">1조 89억 (+30.7%)</span>
+          </button>
+          <button class="pillar-tab" data-pillar="1" role="tab" aria-selected="false">
+            <span class="pt-num">02</span>
+            <span class="pt-title">혁신경제도시</span>
+            <span class="pt-meta">1조 32억 (+24.9%)</span>
+          </button>
+          <button class="pillar-tab" data-pillar="2" role="tab" aria-selected="false">
+            <span class="pt-num">03</span>
+            <span class="pt-title">균형성장도시</span>
+            <span class="pt-meta">1조 7,519억 (+12.8%)</span>
+          </button>
+          <button class="pillar-tab" data-pillar="3" role="tab" aria-selected="false">
+            <span class="pt-num">04</span>
+            <span class="pt-title">시민행복도시</span>
+            <span class="pt-meta">9조 540억 (+11.9%)</span>
+          </button>
+        </div>
+
+        <!-- Active Pillar Banner -->
+        <div id="pillarBanner" class="pillar-banner"></div>
+
+        <!-- Charts Row for Selected Pillar -->
+        <div class="pillar-charts-grid">
+          <div class="surface-card">
+            <h3>과제별 예산 비교 ('26 당초 vs '27(안))</h3>
+            <p class="card-sub">단위: 억 원</p>
+            <div id="pillarSubChart" class="sub-chart-box"></div>
+          </div>
+
+          <div class="surface-card">
+            <div class="card-head-row">
+              <div>
+                <h3>주요 역점사업 예산 TOP 10</h3>
+                <p class="card-sub">구분 필터로 신규·확대·변경 사업을 골라보세요</p>
+              </div>
+              <div id="topFilterPills" class="filter-pills"></div>
+            </div>
+            <div id="pillarTopChart" class="top-chart-box"></div>
+          </div>
+        </div>
+
+        <!-- 4 Sub-Cards for Selected Pillar -->
+        <div id="pillarCardsGrid" class="pillar-cards-grid"></div>
+      </div>
+    </section>
+
+    <!-- 6. 16개 중점추진과제 전체 지형도 + Floating Search (Archetype 3 & 8) -->
+    <section id="tasks-map" class="section-paint-roller">
+      <div class="paint-amber-bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="tasks-header">
+          <div class="tasks-title-block">
+            <span class="section-tag tag-coral">03 · 16 KEY TASKS MAP</span>
+            <h2>16개 중점추진과제<br />전체 지형도</h2>
+            <p>전년 대비 증가율 순 또는 편성 규모 순으로 정렬하고, 키워드로 원하는 사업을 바로 찾아보세요.</p>
+          </div>
+
+          <!-- Floating Pill Search & Sort Controls -->
+          <div class="tasks-controls-card">
+            <div class="search-pill">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <circle cx="11" cy="11" r="7" stroke="#4184EF" stroke-width="2.5"/>
+                <path d="M16.5 16.5L21 21" stroke="#4184EF" stroke-width="2.5" stroke-linecap="round"/>
+              </svg>
+              <input id="taskSearchInput" type="search" placeholder="예: 해양, 청년, 교통, 돌봄, AI..." aria-label="중점추진과제 검색" />
+            </div>
+            <div class="sort-pills">
+              <button class="sort-btn active" data-sort="growth">증가율 높은 순</button>
+              <button class="sort-btn" data-sort="budget">예산 규모 큰 순</button>
+              <button class="sort-btn" data-sort="order">분야별 기본 순</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="surface-card tasks-board">
+          <div id="tasksChartList" class="tasks-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Rolling Hill Roadmap & Lifecycle Welfare (Archetype 4 & 8) -->
+    <section id="roadmap" class="section-roadmap">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag tag-green">04 · 2027 TIMELINE &amp; LIFECYCLE SUPPORT</span>
+          <h2>2027년 주요 변화 타임라인 &amp; 생애주기별 복지</h2>
+          <p>도시 인프라·교통 개통 일정과 생애주기별 맞춤형 복지·돌봄·의료 핵심 지원을 확인하세요.</p>
+        </div>
+
+        <!-- Rolling Hill Roadmap -->
+        <div class="roadmap-wrap">
+          <div class="roadmap-hill" aria-hidden="true"></div>
+          <div class="timeline-grid">
+            <article class="tl-pin">
+              <span class="pin-badge">2027년 1월</span>
+              <h4>도시철도 양산선 개통</h4>
+              <p>도시철도 양산선 본격 운영 및 2호선 연결구간 개통 (38억 원)</p>
+            </article>
+            <article class="tl-pin">
+              <span class="pin-badge">2027년 4월</span>
+              <h4>수정산터널 통행료 무료화</h4>
+              <p>민자운영 종료에 따른 수정산터널 통행료 전면 무료화 (186억 원)</p>
+            </article>
+            <article class="tl-pin">
+              <span class="pin-badge">2027년 5월</span>
+              <h4>부산형 대중교통 통합패스</h4>
+              <p>동백패스(200억)+K-패스(555억) 통합 일원화로 교통비 절감</p>
+            </article>
+            <article class="tl-pin">
+              <span class="pin-badge">2027년 6월</span>
+              <h4>중앙대로 확장공사 준공</h4>
+              <p>L=3.3km, B=35→50m 구간 확장공사 마무리 준공 (558억 원)</p>
+            </article>
+            <article class="tl-pin">
+              <span class="pin-badge">2027년 하반기</span>
+              <h4>녹색·여가 시설 준공</h4>
+              <p>사상숲체험 교육관(33억) 및 동천본류 여과시설(12월, 133억) 준공</p>
+            </article>
+          </div>
+        </div>
+
+        <!-- Lifecycle Welfare Tabs -->
+        <div class="lifecycle-box">
+          <div class="lifecycle-head">
+            <h3>생애주기별 맞춤형 복지·돌봄·의료 핵심 지원</h3>
+            <div class="lifecycle-tabs" role="tablist">
+              <button class="lc-tab active" data-lc="0">01. 결혼·출산</button>
+              <button class="lc-tab" data-lc="1">02. 영유아·아동</button>
+              <button class="lc-tab" data-lc="2">03. 취약계층·의료</button>
+              <button class="lc-tab" data-lc="3">04. 신중년·어르신</button>
+            </div>
+          </div>
+          <div id="lifecycleContent" class="lifecycle-content"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>2027년 부산광역시 예산안 비주얼 요약 리포트</strong>
+        <p>출처: 부산광역시 보도자료 (2026. 11. 9. 배포) | 예산담당관 예산총괄팀 | 11월 11일 시의회 제출</p>
+      </div>
+      <div class="footer-actions">
+        <a href="./11-9(월)%20보도자료_요약.pdf" download="11-9(월) 보도자료_요약.pdf" class="btn-pill btn-emerald">
+          요약 PDF 다운로드
+        </a>
+        <a href="#top" class="btn-pill btn-soft">맨 위로 ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Tooltip -->
+  <div id="chartTooltip" class="chart-tooltip" role="status" aria-hidden="true"></div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
